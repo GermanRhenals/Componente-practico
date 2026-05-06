@@ -1,2 +1,2 @@
-# SOFTWARE-FJ
+# German Rhenals
 componente práctico
